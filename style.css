@@ -1,0 +1,98 @@
+* {
+            box-sizing: border-box;
+            margin: 0px;
+        }
+
+        body {
+            height: 100vh;
+            width: 100%;
+            background-color: black;
+    
+        }
+
+        .container {
+            border: 2px solid white;
+            width: 400px;   
+            height: 500px; 
+            padding: 20px;
+            flex-direction: column;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            color:green;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 45px;
+            text-align: center;
+            
+             
+        }
+
+        h2 {
+             /* border: 2px solid white;
+             width: 200px;   
+             height: 300px;         */
+            color: yellow;
+            font-size: 35px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 120px;
+            margin-bottom: 20px;
+        }
+
+        .inputbox {
+            height: 60px;
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 12px;
+        }
+
+        input {
+            background-color: white;
+            color:red;
+            border: 20px;
+            font-size: 20px;
+            text-align: center;
+            font-weight: 700;
+            border: 2px solid white;
+              border-radius: 5px;
+
+        }
+
+        placeholder {
+            color: yellow;
+        }
+
+        .btn{
+            height: 55px;
+            width: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-left: 90px;
+            border-radius: 5px;
+
+        }
+
+button{
+         width: 35%;
+         height: 30px;
+         border-radius: 2px solid ;
+         font-size: 20px;
+          font-family: serif;
+            font-weight: 700;  
+          color: gray;
+            border-radius: 5px;
+    
+}
+
+
+          @media only screen and(max-width:855px) {
+            body{
+                width :100%;
+            }
+          }
